@@ -1,0 +1,9 @@
+python-dotenv
+qdrant-client
+sentence-transformers==2.2.2
+python-frontmatter
+tiktoken
+openai-agents
+trafilatura
+fastapi
+uvicorn
